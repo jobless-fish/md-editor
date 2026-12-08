@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jobless-fish.github.io/md-editor/sitemap.xml

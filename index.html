@@ -28,7 +28,34 @@
 <title>MD Editor - 깃허브용 마크다운 에디터</title>
 <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 -111.5 715 715%22%3E%3Crect width=%22715%22 height=%22492%22 rx=%2286%22 fill=%22%2330302e%22/%3E%3Cpath fill=%22%23fff%22 transform=%22translate(69.1 63.3) scale(0.4383)%22 d=%22M0 0H170L371 402L297 546L140 244V831H0ZM861 0H965A385 415.5 0 0 1 965 831H668V366L809 95V707H970A229 291 0 0 0 970 125H861ZM649.6 0L805.9 0L478.1 616.4L356.3 551.6ZM355.6 578.4L456.3 631.9L446.7 692.5L309.9 795.3L357.6 705.6A18 18 0 1 0 349.7 701.4L302 791.1L310.7 620.2Z%22/%3E%3C/svg%3E">
-<meta name="description" content="서식 버튼과 도형 툴로 깃허브 README를 만드는 마크다운 에디터. 도형을 그리면 머메이드 코드가 만들어집니다.">
+<meta name="description" content="서식 버튼과 도형 툴로 깃허브 README를 만드는 마크다운 에디터. 도형을 그리면 머메이드 코드가 만들어집니다. 설치·가입 없이 무료.">
+<!-- seo:start -->
+<link rel="canonical" href="https://jobless-fish.github.io/md-editor/">
+<link rel="alternate" hreflang="ko" href="https://jobless-fish.github.io/md-editor/?lang=ko">
+<link rel="alternate" hreflang="en" href="https://jobless-fish.github.io/md-editor/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://jobless-fish.github.io/md-editor/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#efede7">
+<meta property="og:site_name" content="MD Editor">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jobless-fish.github.io/md-editor/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="MD Editor - 깃허브용 마크다운 에디터">
+<meta property="og:description" content="서식 버튼과 도형 툴로 깃허브 README를 만드는 마크다운 에디터. 도형을 그리면 머메이드 코드가 만들어집니다. 설치·가입 없이 무료.">
+<meta property="og:image" content="https://jobless-fish.github.io/md-editor/og-image.png">
+<meta property="og:image:width" content="1360">
+<meta property="og:image:height" content="820">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MD Editor - 깃허브용 마크다운 에디터">
+<meta name="twitter:description" content="서식 버튼과 도형 툴로 깃허브 README를 만드는 마크다운 에디터. 도형을 그리면 머메이드 코드가 만들어집니다. 설치·가입 없이 무료.">
+<meta name="twitter:image" content="https://jobless-fish.github.io/md-editor/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MD Editor","alternateName":"깃허브용 마크다운 에디터","url":"https://jobless-fish.github.io/md-editor/","description":"서식 버튼과 도형 툴로 깃허브 README를 만드는 마크다운 에디터. 도형을 그리면 머메이드 코드가 만들어집니다. 설치·가입 없이 무료.","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","inLanguage":["ko","en"],"isAccessibleForFree":true,"image":"https://jobless-fish.github.io/md-editor/og-image.png","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"author":{"@type":"Person","name":"jobless-fish","url":"https://github.com/jobless-fish"}}</script>
+<!-- seo:end -->
+<!-- ads:start -->
+<meta name="google-adsense-account" content="ca-pub-8584511763720651">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8584511763720651" crossorigin="anonymous"></script>
+<!-- ads:end -->
 <style>
 :root{
   --bg:#efede7;
@@ -545,6 +572,7 @@ html.lang-en .md pre.raw-md::before{content:"Raw HTML · saved as-is"}
 </style>
 </head>
 <body>
+<noscript><main style="max-width:720px;margin:40px auto;padding:0 20px;font-family:sans-serif;line-height:1.7"><h1>MD Editor - 깃허브용 마크다운 에디터</h1><p>서식 버튼과 도형 툴로 깃허브 README를 만드는 무료 마크다운 에디터입니다. 순서도와 깃 그래프를 그림판처럼 그리면 머메이드 코드가 만들어지고, 왼쪽에서 쓰면 오른쪽에 마크다운 코드가 바로 나옵니다. 설치와 가입이 없으며 쓴 글은 내 브라우저에만 보관됩니다. 이 도구는 JavaScript가 켜져 있어야 동작합니다.</p><p>A free Markdown editor for GitHub READMEs: format with buttons, draw flowcharts and git graphs to generate Mermaid code. No install, no sign-up. JavaScript is required.</p></main></noscript>
 
 <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><path id="mdWord" fill="#30302e" d="M840.1 140.8L1002.2 140.8L1002.2 187.4L893.9 187.4L893.9 232L991.7 232L991.7 277.2L893.9 277.2L893.9 326.2L1005 326.2L1005 371.8L840.1 371.8ZM1148.8 131.1L1199 131.1L1199 371.7L1148.8 371.7L1148.8 352.6C1137.6 366.1 1119.6 374.7 1104.6 374.7C1056.9 374.7 1020.9 336.9 1020.9 286.8C1020.9 236.6 1056.9 198.8 1104.6 198.8C1119.6 198.8 1137.6 207.4 1148.8 220.9ZM1111.2 242.7C1088.8 242.7 1072.5 261.5 1072.5 287.4C1072.5 313.2 1088.8 332 1111.2 332C1133.6 332 1149.9 313.2 1149.9 287.4C1149.9 261.5 1133.6 242.7 1111.2 242.7ZM1231.3 202.3L1282.8 202.3L1282.8 371.8L1231.3 371.8ZM1257.3 124.9C1273 124.9 1285.8 137.6 1285.8 153.3C1285.8 168.9 1273 181.7 1257.3 181.7C1241.7 181.7 1228.9 168.9 1228.9 153.3C1228.9 137.6 1241.7 124.9 1257.3 124.9ZM1328.1 156.1L1378.8 156.1L1378.8 202.5L1415.3 202.5L1415.3 243L1378.8 243L1378.8 312.4C1378.8 323.4 1384.6 331.1 1395.6 331.2L1416.3 331.2L1416.3 370.2C1405.6 372.8 1393.6 374.2 1379.6 374.2C1349.6 374.2 1328.1 356.4 1328.1 322.4L1328.1 243L1304.2 243L1304.2 202.5L1328.1 202.5ZM1516.3 198.3C1566.6 198.3 1605.3 236.8 1605.3 286.7C1605.3 336.6 1566.6 375.1 1516.3 375.1C1466 375.1 1427.3 336.6 1427.3 286.7C1427.3 236.8 1466 198.3 1516.3 198.3ZM1516.4 242.6C1494.2 242.6 1478.1 261.4 1478.1 287.3C1478.1 313.2 1494.2 332 1516.4 332C1538.7 332 1554.8 313.2 1554.8 287.3C1554.8 261.4 1538.7 242.6 1516.4 242.6ZM1627.3 202.1L1677.7 202.1L1677.7 227.4C1683.6 212.4 1703.6 199 1729.6 199L1733.6 199L1733.6 247.3L1719.6 247.3C1697.6 247.3 1677.7 264.4 1677.7 292.4L1677.7 371.8L1627.3 371.8Z"/><symbol id="mdLogo" viewBox="0 0 1734 492"><rect width="715" height="492" rx="86" fill="#30302e"/><path fill="#fff" transform="translate(69.1 63.3) scale(0.4383)" d="M0 0H170L371 402L297 546L140 244V831H0ZM861 0H965A385 415.5 0 0 1 965 831H668V366L809 95V707H970A229 291 0 0 0 970 125H861ZM649.6 0L805.9 0L478.1 616.4L356.3 551.6ZM355.6 578.4L456.3 631.9L446.7 692.5L309.9 795.3L357.6 705.6A18 18 0 1 0 349.7 701.4L302 791.1L310.7 620.2Z"/><use href="#mdWord"/></symbol></defs></svg>
 

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://jobless-fish.github.io/md-editor/</loc><lastmod>2026-12-08</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jobless-fish.github.io/md-editor/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jobless-fish.github.io/md-editor/?lang=en"/>
+  </url>
+  <url><loc>https://jobless-fish.github.io/md-editor/privacy.html</loc><lastmod>2026-12-08</lastmod><priority>0.3</priority></url>
+</urlset>
